@@ -1,8 +1,8 @@
 {
-  "version": "2026.11.29",
+  "version": "2026.11.30",
   "satellite": "Turksat 42.0E",
   "description": "TKGS Türksat LCN Sıralama Şablonu – Türksat resmi verisi",
-  "updated_at": "2026-11-29T11:31:33.870601+00:00",
+  "updated_at": "2026-11-30T12:57:26.313930+00:00",
   "source": "turksat.com.tr",
   "channel_count": 368,
   "channels": [
@@ -395,7 +395,7 @@
     },
     {
       "lcn": 1001,
-      "name": "5 INTERNATIONAL",
+      "name": "REN INTERNATIONAL",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -404,15 +404,6 @@
     },
     {
       "lcn": 1002,
-      "name": "UMKA",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 11012,
-      "pol": "H"
-    },
-    {
-      "lcn": 1003,
       "name": "IZVESTIYA",
       "sid": 0,
       "tsid": 0,
@@ -421,8 +412,17 @@
       "pol": "H"
     },
     {
+      "lcn": 1003,
+      "name": "NTV MIR",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 11012,
+      "pol": "H"
+    },
+    {
       "lcn": 1004,
-      "name": "TNT INT",
+      "name": "START EPIC",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -440,7 +440,7 @@
     },
     {
       "lcn": 1006,
-      "name": "MOSCOW 24",
+      "name": "NTV STYLE",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -458,42 +458,6 @@
     },
     {
       "lcn": 1008,
-      "name": "PERETS INTERNATIONAL",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 11012,
-      "pol": "H"
-    },
-    {
-      "lcn": 1009,
-      "name": "REN INTERNATIONAL",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 11012,
-      "pol": "H"
-    },
-    {
-      "lcn": 1010,
-      "name": "RUSSIA 24",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 11012,
-      "pol": "H"
-    },
-    {
-      "lcn": 1011,
-      "name": "NTV STYLE",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 11012,
-      "pol": "H"
-    },
-    {
-      "lcn": 1012,
       "name": "NTV PRAVO",
       "sid": 0,
       "tsid": 0,
@@ -502,8 +466,8 @@
       "pol": "H"
     },
     {
-      "lcn": 1013,
-      "name": "TNT MUSIC",
+      "lcn": 1009,
+      "name": "RUSSIA 24",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -511,7 +475,34 @@
       "pol": "H"
     },
     {
-      "lcn": 1014,
+      "lcn": 1010,
+      "name": "5 INTERNATIONAL",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 11012,
+      "pol": "H"
+    },
+    {
+      "lcn": 1011,
+      "name": "STS INTERNATIONAL",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 11012,
+      "pol": "H"
+    },
+    {
+      "lcn": 1012,
+      "name": "MOSCOW 24",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 11012,
+      "pol": "H"
+    },
+    {
+      "lcn": 1013,
       "name": "START AIR",
       "sid": 0,
       "tsid": 0,
@@ -520,8 +511,8 @@
       "pol": "H"
     },
     {
-      "lcn": 1015,
-      "name": "START WORLD",
+      "lcn": 1014,
+      "name": "TNT MUSIC",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -529,7 +520,7 @@
       "pol": "H"
     },
     {
-      "lcn": 1016,
+      "lcn": 1015,
       "name": "RTR PLANETA",
       "sid": 0,
       "tsid": 0,
@@ -538,25 +529,16 @@
       "pol": "H"
     },
     {
+      "lcn": 1016,
+      "name": "TNT INT",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 11012,
+      "pol": "H"
+    },
+    {
       "lcn": 1017,
-      "name": "START EPIC",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 11012,
-      "pol": "H"
-    },
-    {
-      "lcn": 1018,
-      "name": "NTV MIR",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 11012,
-      "pol": "H"
-    },
-    {
-      "lcn": 1019,
       "name": "RTVI",
       "sid": 0,
       "tsid": 0,
@@ -565,8 +547,26 @@
       "pol": "H"
     },
     {
+      "lcn": 1018,
+      "name": "PERETS INTERNATIONAL",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 11012,
+      "pol": "H"
+    },
+    {
+      "lcn": 1019,
+      "name": "START WORLD",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 11012,
+      "pol": "H"
+    },
+    {
       "lcn": 1020,
-      "name": "STS INTERNATIONAL",
+      "name": "UMKA",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -584,33 +584,6 @@
     },
     {
       "lcn": 1022,
-      "name": "SHOW MAX HD",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 11845,
-      "pol": "V"
-    },
-    {
-      "lcn": 1023,
-      "name": "KANAL 1",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 11845,
-      "pol": "V"
-    },
-    {
-      "lcn": 1024,
-      "name": "SHOW TURK HD",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 11845,
-      "pol": "V"
-    },
-    {
-      "lcn": 1025,
       "name": "ATV AVRUPA",
       "sid": 0,
       "tsid": 0,
@@ -619,52 +592,7 @@
       "pol": "V"
     },
     {
-      "lcn": 1026,
-      "name": "A NEWS HD",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 11833,
-      "pol": "V"
-    },
-    {
-      "lcn": 1027,
-      "name": "A HABER.",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 11833,
-      "pol": "V"
-    },
-    {
-      "lcn": 1028,
-      "name": "TV4 HD",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 11862,
-      "pol": "V"
-    },
-    {
-      "lcn": 1029,
-      "name": "TÜRKMENELİ TV HD",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 11825,
-      "pol": "V"
-    },
-    {
-      "lcn": 1030,
-      "name": "HT SPOR",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 11845,
-      "pol": "V"
-    },
-    {
-      "lcn": 1031,
+      "lcn": 1023,
       "name": "HABERTÜRK HD",
       "sid": 0,
       "tsid": 0,
@@ -673,8 +601,80 @@
       "pol": "V"
     },
     {
+      "lcn": 1024,
+      "name": "A NEWS HD",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 11833,
+      "pol": "V"
+    },
+    {
+      "lcn": 1025,
+      "name": "TÜRKMENELİ TV HD",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 11825,
+      "pol": "V"
+    },
+    {
+      "lcn": 1026,
+      "name": "HT SPOR",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 11845,
+      "pol": "V"
+    },
+    {
+      "lcn": 1027,
+      "name": "SHOW TURK HD",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 11845,
+      "pol": "V"
+    },
+    {
+      "lcn": 1028,
+      "name": "SHOW MAX HD",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 11845,
+      "pol": "V"
+    },
+    {
+      "lcn": 1029,
+      "name": "A HABER.",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 11833,
+      "pol": "V"
+    },
+    {
+      "lcn": 1030,
+      "name": "KANAL 1",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 11845,
+      "pol": "V"
+    },
+    {
+      "lcn": 1031,
+      "name": "TV4 HD",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 11862,
+      "pol": "V"
+    },
+    {
       "lcn": 1032,
-      "name": "TİVİBU SPOR HD",
+      "name": "TİVİBU TANITIM HD",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -692,7 +692,7 @@
     },
     {
       "lcn": 1034,
-      "name": "TİVİBU TANITIM HD",
+      "name": "TİVİBU SPOR HD",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -719,7 +719,7 @@
     },
     {
       "lcn": 1037,
-      "name": "KANAL 3 HD",
+      "name": "TV 1",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -728,7 +728,7 @@
     },
     {
       "lcn": 1038,
-      "name": "ORDU ALTAŞ TV",
+      "name": "KANAL 3 HD",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -737,7 +737,7 @@
     },
     {
       "lcn": 1039,
-      "name": "FREEDOM.",
+      "name": "TV 52",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -746,7 +746,7 @@
     },
     {
       "lcn": 1040,
-      "name": "TMB TV",
+      "name": "TV KAYSERİ",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -755,7 +755,7 @@
     },
     {
       "lcn": 1041,
-      "name": "BİR TV",
+      "name": "TV 264",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -764,7 +764,7 @@
     },
     {
       "lcn": 1042,
-      "name": "TV KAYSERİ",
+      "name": "tv42",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -782,7 +782,7 @@
     },
     {
       "lcn": 1044,
-      "name": "KRT TV HD",
+      "name": "BİR TV",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -791,7 +791,7 @@
     },
     {
       "lcn": 1045,
-      "name": "TV 264",
+      "name": "KÖY TV",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -800,7 +800,7 @@
     },
     {
       "lcn": 1046,
-      "name": "KANAL 32",
+      "name": "ORDU ALTAŞ TV",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -809,7 +809,7 @@
     },
     {
       "lcn": 1047,
-      "name": "DOST TV",
+      "name": "TV DEN",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -818,7 +818,7 @@
     },
     {
       "lcn": 1048,
-      "name": "tv42",
+      "name": "DOST TV",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -827,7 +827,7 @@
     },
     {
       "lcn": 1049,
-      "name": "TV 52",
+      "name": "TMB TV",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -836,7 +836,7 @@
     },
     {
       "lcn": 1050,
-      "name": "KON TV HD",
+      "name": "EKİN TÜRK TV",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -845,7 +845,7 @@
     },
     {
       "lcn": 1051,
-      "name": "EKİN TÜRK TV",
+      "name": "KON TV HD",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -863,7 +863,7 @@
     },
     {
       "lcn": 1053,
-      "name": "KÖY TV",
+      "name": "KANAL 32",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -872,7 +872,7 @@
     },
     {
       "lcn": 1054,
-      "name": "TV 1",
+      "name": "FREEDOM.",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -881,7 +881,7 @@
     },
     {
       "lcn": 1055,
-      "name": "TV DEN",
+      "name": "KRT TV HD",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -890,24 +890,6 @@
     },
     {
       "lcn": 1056,
-      "name": "TLC HD",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12015,
-      "pol": "H"
-    },
-    {
-      "lcn": 1057,
-      "name": "DMAX HD",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12015,
-      "pol": "H"
-    },
-    {
-      "lcn": 1058,
       "name": "DMAX",
       "sid": 0,
       "tsid": 0,
@@ -916,25 +898,25 @@
       "pol": "H"
     },
     {
+      "lcn": 1057,
+      "name": "TLC HD",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12015,
+      "pol": "H"
+    },
+    {
+      "lcn": 1058,
+      "name": "DMAX HD",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12015,
+      "pol": "H"
+    },
+    {
       "lcn": 1059,
-      "name": "EURO D HD",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12034,
-      "pol": "V"
-    },
-    {
-      "lcn": 1060,
-      "name": "TV8 INT HD",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12034,
-      "pol": "V"
-    },
-    {
-      "lcn": 1061,
       "name": "D ANADOLU",
       "sid": 0,
       "tsid": 0,
@@ -943,7 +925,7 @@
       "pol": "V"
     },
     {
-      "lcn": 1062,
+      "lcn": 1060,
       "name": "RUMELİ TV",
       "sid": 0,
       "tsid": 0,
@@ -952,43 +934,25 @@
       "pol": "V"
     },
     {
+      "lcn": 1061,
+      "name": "TV8 INT HD",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12034,
+      "pol": "V"
+    },
+    {
+      "lcn": 1062,
+      "name": "EURO D HD",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12034,
+      "pol": "V"
+    },
+    {
       "lcn": 1063,
-      "name": "TRT ARAPÇA",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12092,
-      "pol": "H"
-    },
-    {
-      "lcn": 1064,
-      "name": "TRT BELGESEL",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12092,
-      "pol": "H"
-    },
-    {
-      "lcn": 1065,
-      "name": "TRT KURD",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12092,
-      "pol": "H"
-    },
-    {
-      "lcn": 1066,
-      "name": "TRT HABER",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12092,
-      "pol": "H"
-    },
-    {
-      "lcn": 1067,
       "name": "TRT ARAPÇA HD",
       "sid": 0,
       "tsid": 0,
@@ -997,8 +961,8 @@
       "pol": "H"
     },
     {
-      "lcn": 1068,
-      "name": "TRT MÜZİK",
+      "lcn": 1064,
+      "name": "TRT HABER",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -1006,16 +970,7 @@
       "pol": "H"
     },
     {
-      "lcn": 1069,
-      "name": "TRT 1",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12092,
-      "pol": "H"
-    },
-    {
-      "lcn": 1070,
+      "lcn": 1065,
       "name": "TRT ÇOCUK",
       "sid": 0,
       "tsid": 0,
@@ -1024,8 +979,53 @@
       "pol": "H"
     },
     {
+      "lcn": 1066,
+      "name": "TRT DİYANET ÇOCUK",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12092,
+      "pol": "H"
+    },
+    {
+      "lcn": 1067,
+      "name": "TRT KURD",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12092,
+      "pol": "H"
+    },
+    {
+      "lcn": 1068,
+      "name": "TRT ARAPÇA",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12092,
+      "pol": "H"
+    },
+    {
+      "lcn": 1069,
+      "name": "TRT BELGESEL",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12092,
+      "pol": "H"
+    },
+    {
+      "lcn": 1070,
+      "name": "TRT 1",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12092,
+      "pol": "H"
+    },
+    {
       "lcn": 1071,
-      "name": "TRT GENÇ",
+      "name": "TRT MÜZİK",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -1043,7 +1043,7 @@
     },
     {
       "lcn": 1073,
-      "name": "TRT DİYANET ÇOCUK",
+      "name": "TRT GENÇ",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -1052,7 +1052,7 @@
     },
     {
       "lcn": 1074,
-      "name": "TRT SPOR HD",
+      "name": "TRT BELGESEL HD",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -1061,7 +1061,7 @@
     },
     {
       "lcn": 1075,
-      "name": "TRT HABER HD",
+      "name": "TRT 1 HD",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -1079,7 +1079,7 @@
     },
     {
       "lcn": 1077,
-      "name": "TRT MÜZİK HD",
+      "name": "TRT SPOR HD",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -1088,7 +1088,7 @@
     },
     {
       "lcn": 1078,
-      "name": "TRT BELGESEL HD",
+      "name": "TRT HABER HD",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -1106,7 +1106,7 @@
     },
     {
       "lcn": 1080,
-      "name": "TRT 1 HD",
+      "name": "TRT MÜZİK HD",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -1115,7 +1115,7 @@
     },
     {
       "lcn": 1081,
-      "name": "VAV TV",
+      "name": "A SPOR HD",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -1133,7 +1133,7 @@
     },
     {
       "lcn": 1083,
-      "name": "A SPOR HD",
+      "name": "VAV TV",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -1142,33 +1142,6 @@
     },
     {
       "lcn": 1084,
-      "name": "MK TV",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12265,
-      "pol": "V"
-    },
-    {
-      "lcn": 1085,
-      "name": "AKSU TV",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12265,
-      "pol": "V"
-    },
-    {
-      "lcn": 1086,
-      "name": "KANAL 26",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12265,
-      "pol": "V"
-    },
-    {
-      "lcn": 1087,
       "name": "MALATYA VUSLAT TV",
       "sid": 0,
       "tsid": 0,
@@ -1177,61 +1150,7 @@
       "pol": "V"
     },
     {
-      "lcn": 1088,
-      "name": "GRT.",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12265,
-      "pol": "V"
-    },
-    {
-      "lcn": 1089,
-      "name": "BRTV",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12265,
-      "pol": "V"
-    },
-    {
-      "lcn": 1090,
-      "name": "TV3",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12265,
-      "pol": "V"
-    },
-    {
-      "lcn": 1091,
-      "name": "SUN RTV",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12265,
-      "pol": "V"
-    },
-    {
-      "lcn": 1092,
-      "name": "KANAL 15",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12265,
-      "pol": "V"
-    },
-    {
-      "lcn": 1093,
-      "name": "KANAL 58",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12265,
-      "pol": "V"
-    },
-    {
-      "lcn": 1094,
+      "lcn": 1085,
       "name": "ES TV",
       "sid": 0,
       "tsid": 0,
@@ -1240,8 +1159,8 @@
       "pol": "V"
     },
     {
-      "lcn": 1095,
-      "name": "CAN TEMPO TV",
+      "lcn": 1086,
+      "name": "SUN RTV",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -1249,7 +1168,7 @@
       "pol": "V"
     },
     {
-      "lcn": 1096,
+      "lcn": 1087,
       "name": "KANAL 12",
       "sid": 0,
       "tsid": 0,
@@ -1258,52 +1177,7 @@
       "pol": "V"
     },
     {
-      "lcn": 1097,
-      "name": "ON4 TV",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12265,
-      "pol": "V"
-    },
-    {
-      "lcn": 1098,
-      "name": "İKRA TV",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12265,
-      "pol": "V"
-    },
-    {
-      "lcn": 1099,
-      "name": "ER TV",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12265,
-      "pol": "V"
-    },
-    {
-      "lcn": 1100,
-      "name": "POWERTURK HD",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12265,
-      "pol": "V"
-    },
-    {
-      "lcn": 1101,
-      "name": "TİVİ 6",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12265,
-      "pol": "V"
-    },
-    {
-      "lcn": 1102,
+      "lcn": 1088,
       "name": "VAN65",
       "sid": 0,
       "tsid": 0,
@@ -1312,8 +1186,8 @@
       "pol": "V"
     },
     {
-      "lcn": 1103,
-      "name": "ÇİFTÇİ TV",
+      "lcn": 1089,
+      "name": "AKSU TV",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -1321,8 +1195,8 @@
       "pol": "V"
     },
     {
-      "lcn": 1104,
-      "name": "KANAL FIRAT",
+      "lcn": 1090,
+      "name": "POWERTURK HD",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -1330,8 +1204,8 @@
       "pol": "V"
     },
     {
-      "lcn": 1105,
-      "name": "KANAL V",
+      "lcn": 1091,
+      "name": "İKRA TV",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -1339,7 +1213,7 @@
       "pol": "V"
     },
     {
-      "lcn": 1106,
+      "lcn": 1092,
       "name": "SAT 7 TÜRK",
       "sid": 0,
       "tsid": 0,
@@ -1348,8 +1222,8 @@
       "pol": "V"
     },
     {
-      "lcn": 1107,
-      "name": "KANAL 23",
+      "lcn": 1093,
+      "name": "MK TV",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -1357,8 +1231,8 @@
       "pol": "V"
     },
     {
-      "lcn": 1108,
-      "name": "MERCAN TV",
+      "lcn": 1094,
+      "name": "KANAL FIRAT",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -1366,7 +1240,16 @@
       "pol": "V"
     },
     {
-      "lcn": 1109,
+      "lcn": 1095,
+      "name": "TV3",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12265,
+      "pol": "V"
+    },
+    {
+      "lcn": 1096,
       "name": "TV 41",
       "sid": 0,
       "tsid": 0,
@@ -1375,8 +1258,125 @@
       "pol": "V"
     },
     {
+      "lcn": 1097,
+      "name": "KANAL 26",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12265,
+      "pol": "V"
+    },
+    {
+      "lcn": 1098,
+      "name": "KANAL V",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12265,
+      "pol": "V"
+    },
+    {
+      "lcn": 1099,
+      "name": "ON4 TV",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12265,
+      "pol": "V"
+    },
+    {
+      "lcn": 1100,
+      "name": "KANAL 15",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12265,
+      "pol": "V"
+    },
+    {
+      "lcn": 1101,
+      "name": "MERCAN TV",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12265,
+      "pol": "V"
+    },
+    {
+      "lcn": 1102,
+      "name": "CAN TEMPO TV",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12265,
+      "pol": "V"
+    },
+    {
+      "lcn": 1103,
+      "name": "TİVİ 6",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12265,
+      "pol": "V"
+    },
+    {
+      "lcn": 1104,
+      "name": "BRTV",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12265,
+      "pol": "V"
+    },
+    {
+      "lcn": 1105,
+      "name": "ÇİFTÇİ TV",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12265,
+      "pol": "V"
+    },
+    {
+      "lcn": 1106,
+      "name": "GRT.",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12265,
+      "pol": "V"
+    },
+    {
+      "lcn": 1107,
+      "name": "ER TV",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12265,
+      "pol": "V"
+    },
+    {
+      "lcn": 1108,
+      "name": "KANAL 58",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12265,
+      "pol": "V"
+    },
+    {
+      "lcn": 1109,
+      "name": "KANAL 23",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12265,
+      "pol": "V"
+    },
+    {
       "lcn": 1110,
-      "name": "NHK WORLD-JAPAN",
+      "name": "KOCAELİ TV",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -1385,7 +1385,7 @@
     },
     {
       "lcn": 1111,
-      "name": "TV 2 HD",
+      "name": "CARTON NETWORK",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -1394,7 +1394,7 @@
     },
     {
       "lcn": 1112,
-      "name": "CNBC-e",
+      "name": "TV 2 HD",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -1412,24 +1412,6 @@
     },
     {
       "lcn": 1114,
-      "name": "KOCAELİ TV",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12245,
-      "pol": "H"
-    },
-    {
-      "lcn": 1115,
-      "name": "CARTON NETWORK",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12245,
-      "pol": "H"
-    },
-    {
-      "lcn": 1116,
       "name": "T.A.Y. TV",
       "sid": 0,
       "tsid": 0,
@@ -1438,8 +1420,26 @@
       "pol": "H"
     },
     {
+      "lcn": 1115,
+      "name": "CNBC-e",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12245,
+      "pol": "H"
+    },
+    {
+      "lcn": 1116,
+      "name": "NHK WORLD-JAPAN",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12245,
+      "pol": "H"
+    },
+    {
       "lcn": 1117,
-      "name": "HT SPOR",
+      "name": "BLOOMBERG HT HD",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -1457,7 +1457,7 @@
     },
     {
       "lcn": 1119,
-      "name": "BLOOMBERG HT HD",
+      "name": "HABERTÜRK HD",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -1475,7 +1475,7 @@
     },
     {
       "lcn": 1121,
-      "name": "HABERTÜRK HD",
+      "name": "HT SPOR",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -1493,11 +1493,11 @@
     },
     {
       "lcn": 1123,
-      "name": "EKOTÜRK HD",
+      "name": "TGRT BELGESEL HD",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
-      "freq": 12345,
+      "freq": 12380,
       "pol": "V"
     },
     {
@@ -1511,16 +1511,7 @@
     },
     {
       "lcn": 1125,
-      "name": "AGRO TV",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12345,
-      "pol": "V"
-    },
-    {
-      "lcn": 1126,
-      "name": "TGRT BELGESEL HD",
+      "name": "STOON TV",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -1528,7 +1519,7 @@
       "pol": "V"
     },
     {
-      "lcn": 1127,
+      "lcn": 1126,
       "name": "VAN TV",
       "sid": 0,
       "tsid": 0,
@@ -1537,12 +1528,21 @@
       "pol": "V"
     },
     {
-      "lcn": 1128,
-      "name": "STOON TV",
+      "lcn": 1127,
+      "name": "AGRO TV",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
-      "freq": 12380,
+      "freq": 12345,
+      "pol": "V"
+    },
+    {
+      "lcn": 1128,
+      "name": "EKOTÜRK HD",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12345,
       "pol": "V"
     },
     {
@@ -1583,123 +1583,6 @@
     },
     {
       "lcn": 1133,
-      "name": "GÜNEYDOĞU TV",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12423,
-      "pol": "V"
-    },
-    {
-      "lcn": 1134,
-      "name": "İLKE  TV",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12458,
-      "pol": "V"
-    },
-    {
-      "lcn": 1135,
-      "name": "TV2020",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12458,
-      "pol": "V"
-    },
-    {
-      "lcn": 1136,
-      "name": "FM TV",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12423,
-      "pol": "V"
-    },
-    {
-      "lcn": 1137,
-      "name": "TH TÜRKHABER",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12423,
-      "pol": "V"
-    },
-    {
-      "lcn": 1138,
-      "name": "GENÇ TV",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12458,
-      "pol": "V"
-    },
-    {
-      "lcn": 1139,
-      "name": "ADA TV",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12458,
-      "pol": "V"
-    },
-    {
-      "lcn": 1140,
-      "name": "KANAL T",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12458,
-      "pol": "V"
-    },
-    {
-      "lcn": 1141,
-      "name": "KANAL 33",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12458,
-      "pol": "V"
-    },
-    {
-      "lcn": 1142,
-      "name": "HRT TV",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12423,
-      "pol": "V"
-    },
-    {
-      "lcn": 1143,
-      "name": "TÜRKSAT TANITIM HD",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12458,
-      "pol": "V"
-    },
-    {
-      "lcn": 1144,
-      "name": "PATI TV",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12458,
-      "pol": "V"
-    },
-    {
-      "lcn": 1145,
-      "name": "LUYS TV",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12458,
-      "pol": "V"
-    },
-    {
-      "lcn": 1146,
       "name": "KANAL AVRUPA",
       "sid": 0,
       "tsid": 0,
@@ -1708,16 +1591,16 @@
       "pol": "V"
     },
     {
-      "lcn": 1147,
-      "name": "MELTEM TV",
+      "lcn": 1134,
+      "name": "KANAL T",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
-      "freq": 12423,
+      "freq": 12458,
       "pol": "V"
     },
     {
-      "lcn": 1148,
+      "lcn": 1135,
       "name": "KANAL URFA",
       "sid": 0,
       "tsid": 0,
@@ -1726,52 +1609,7 @@
       "pol": "V"
     },
     {
-      "lcn": 1149,
-      "name": "HDKARADENİZ.",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12458,
-      "pol": "V"
-    },
-    {
-      "lcn": 1150,
-      "name": "KADIRGA TV",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12423,
-      "pol": "V"
-    },
-    {
-      "lcn": 1151,
-      "name": "KUDÜS TV",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12458,
-      "pol": "V"
-    },
-    {
-      "lcn": 1152,
-      "name": "NR1 TÜRK TV HD",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12458,
-      "pol": "V"
-    },
-    {
-      "lcn": 1153,
-      "name": "LALEGÜL",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12423,
-      "pol": "V"
-    },
-    {
-      "lcn": 1154,
+      "lcn": 1136,
       "name": "LİNE TV",
       "sid": 0,
       "tsid": 0,
@@ -1780,7 +1618,34 @@
       "pol": "V"
     },
     {
-      "lcn": 1155,
+      "lcn": 1137,
+      "name": "HDKARADENİZ.",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12458,
+      "pol": "V"
+    },
+    {
+      "lcn": 1138,
+      "name": "PATI TV",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12458,
+      "pol": "V"
+    },
+    {
+      "lcn": 1139,
+      "name": "GENÇ TV",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12458,
+      "pol": "V"
+    },
+    {
+      "lcn": 1140,
       "name": "BRT 2 HD",
       "sid": 0,
       "tsid": 0,
@@ -1789,34 +1654,16 @@
       "pol": "V"
     },
     {
-      "lcn": 1156,
-      "name": "ULUSAL 1 TV",
+      "lcn": 1141,
+      "name": "TÜRKSAT TANITIM HD",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
-      "freq": 12423,
+      "freq": 12458,
       "pol": "V"
     },
     {
-      "lcn": 1157,
-      "name": "K KARDELEN TV",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12423,
-      "pol": "V"
-    },
-    {
-      "lcn": 1158,
-      "name": "GRT",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12423,
-      "pol": "V"
-    },
-    {
-      "lcn": 1159,
+      "lcn": 1142,
       "name": "BRT 1 HD",
       "sid": 0,
       "tsid": 0,
@@ -1825,7 +1672,16 @@
       "pol": "V"
     },
     {
-      "lcn": 1160,
+      "lcn": 1143,
+      "name": "GRT",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12423,
+      "pol": "V"
+    },
+    {
+      "lcn": 1144,
       "name": "KIBRIS TV HD",
       "sid": 0,
       "tsid": 0,
@@ -1834,43 +1690,151 @@
       "pol": "V"
     },
     {
+      "lcn": 1145,
+      "name": "İLKE  TV",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12458,
+      "pol": "V"
+    },
+    {
+      "lcn": 1146,
+      "name": "HRT TV",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12423,
+      "pol": "V"
+    },
+    {
+      "lcn": 1147,
+      "name": "ADA TV",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12458,
+      "pol": "V"
+    },
+    {
+      "lcn": 1148,
+      "name": "TH TÜRKHABER",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12423,
+      "pol": "V"
+    },
+    {
+      "lcn": 1149,
+      "name": "FM TV",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12423,
+      "pol": "V"
+    },
+    {
+      "lcn": 1150,
+      "name": "LUYS TV",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12458,
+      "pol": "V"
+    },
+    {
+      "lcn": 1151,
+      "name": "K KARDELEN TV",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12423,
+      "pol": "V"
+    },
+    {
+      "lcn": 1152,
+      "name": "KADIRGA TV",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12423,
+      "pol": "V"
+    },
+    {
+      "lcn": 1153,
+      "name": "ULUSAL 1 TV",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12423,
+      "pol": "V"
+    },
+    {
+      "lcn": 1154,
+      "name": "KANAL 33",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12458,
+      "pol": "V"
+    },
+    {
+      "lcn": 1155,
+      "name": "NR1 TÜRK TV HD",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12458,
+      "pol": "V"
+    },
+    {
+      "lcn": 1156,
+      "name": "GÜNEYDOĞU TV",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12423,
+      "pol": "V"
+    },
+    {
+      "lcn": 1157,
+      "name": "TV2020",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12458,
+      "pol": "V"
+    },
+    {
+      "lcn": 1158,
+      "name": "MELTEM TV",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12423,
+      "pol": "V"
+    },
+    {
+      "lcn": 1159,
+      "name": "LALEGÜL",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12423,
+      "pol": "V"
+    },
+    {
+      "lcn": 1160,
+      "name": "KUDÜS TV",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12458,
+      "pol": "V"
+    },
+    {
       "lcn": 1161,
-      "name": "TÜRKSAT SAAT",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12458,
-      "pol": "H"
-    },
-    {
-      "lcn": 1162,
-      "name": "TÜRKSAT TANITIM",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12423,
-      "pol": "H"
-    },
-    {
-      "lcn": 1163,
-      "name": "AYAZ TV",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12423,
-      "pol": "H"
-    },
-    {
-      "lcn": 1164,
-      "name": "TRT EBA HD",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12458,
-      "pol": "H"
-    },
-    {
-      "lcn": 1165,
       "name": "WITNESS EYE",
       "sid": 0,
       "tsid": 0,
@@ -1879,12 +1843,48 @@
       "pol": "H"
     },
     {
-      "lcn": 1166,
+      "lcn": 1162,
+      "name": "AYAZ TV",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12423,
+      "pol": "H"
+    },
+    {
+      "lcn": 1163,
+      "name": "TRT EBA HD",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12458,
+      "pol": "H"
+    },
+    {
+      "lcn": 1164,
       "name": "TÜRKSAT TANITIM",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
       "freq": 12458,
+      "pol": "H"
+    },
+    {
+      "lcn": 1165,
+      "name": "TÜRKSAT SAAT",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12458,
+      "pol": "H"
+    },
+    {
+      "lcn": 1166,
+      "name": "KABLO INFO HD",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12423,
       "pol": "H"
     },
     {
@@ -1898,7 +1898,7 @@
     },
     {
       "lcn": 1168,
-      "name": "DİYANET TV",
+      "name": "TÜRKSAT TANITIM",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -1907,7 +1907,7 @@
     },
     {
       "lcn": 1169,
-      "name": "KABLO INFO HD",
+      "name": "DİYANET TV",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -1916,7 +1916,7 @@
     },
     {
       "lcn": 1170,
-      "name": "AIT TV",
+      "name": "MBC 2",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -1925,7 +1925,7 @@
     },
     {
       "lcn": 1171,
-      "name": "DW TV",
+      "name": "PROPERTY TV",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -1943,7 +1943,7 @@
     },
     {
       "lcn": 1173,
-      "name": "FOOTPRINT TV",
+      "name": "KPEGAH TV",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -1952,7 +1952,7 @@
     },
     {
       "lcn": 1174,
-      "name": "LUMEN CHRİSTİ TV",
+      "name": "MAX TV",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -1961,7 +1961,7 @@
     },
     {
       "lcn": 1175,
-      "name": "ABY TV",
+      "name": "FOOTPRINT TV",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -1970,60 +1970,6 @@
     },
     {
       "lcn": 1176,
-      "name": "PROPERTY TV",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12554,
-      "pol": "V"
-    },
-    {
-      "lcn": 1177,
-      "name": "TRT WORLD",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12554,
-      "pol": "V"
-    },
-    {
-      "lcn": 1178,
-      "name": "MX24 TV",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12554,
-      "pol": "V"
-    },
-    {
-      "lcn": 1179,
-      "name": "SIRIUS TV",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12554,
-      "pol": "V"
-    },
-    {
-      "lcn": 1180,
-      "name": "GHC",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12554,
-      "pol": "V"
-    },
-    {
-      "lcn": 1181,
-      "name": "MBC 2",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12554,
-      "pol": "V"
-    },
-    {
-      "lcn": 1182,
       "name": "RHEMA TV",
       "sid": 0,
       "tsid": 0,
@@ -2032,8 +1978,62 @@
       "pol": "V"
     },
     {
+      "lcn": 1177,
+      "name": "SIRIUS TV",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12554,
+      "pol": "V"
+    },
+    {
+      "lcn": 1178,
+      "name": "ABY TV",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12554,
+      "pol": "V"
+    },
+    {
+      "lcn": 1179,
+      "name": "AL JAZEERA",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12554,
+      "pol": "V"
+    },
+    {
+      "lcn": 1180,
+      "name": "CRYSTAL TV PRIME",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12554,
+      "pol": "V"
+    },
+    {
+      "lcn": 1181,
+      "name": "CRYSTAL MEGA WORLD",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12554,
+      "pol": "V"
+    },
+    {
+      "lcn": 1182,
+      "name": "DW TV",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12554,
+      "pol": "V"
+    },
+    {
       "lcn": 1183,
-      "name": "CRYSTAL TV XTRA",
+      "name": "TODAYS TV",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -2042,7 +2042,7 @@
     },
     {
       "lcn": 1184,
-      "name": "KIDS ARENA",
+      "name": "LUMEN CHRİSTİ TV",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -2060,7 +2060,7 @@
     },
     {
       "lcn": 1186,
-      "name": "CRYSTAL TV PRIME",
+      "name": "MX24 TV",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -2069,7 +2069,7 @@
     },
     {
       "lcn": 1187,
-      "name": "KPEGAH TV",
+      "name": "CRYSTAL TV XTRA",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -2078,7 +2078,7 @@
     },
     {
       "lcn": 1188,
-      "name": "CHARISMA TV",
+      "name": "GHC",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -2087,7 +2087,7 @@
     },
     {
       "lcn": 1189,
-      "name": "AL JAZEERA",
+      "name": "TRT WORLD",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -2096,7 +2096,7 @@
     },
     {
       "lcn": 1190,
-      "name": "CRYSTAL MEGA WORLD",
+      "name": "CHARISMA TV",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -2105,7 +2105,7 @@
     },
     {
       "lcn": 1191,
-      "name": "TODAYS TV",
+      "name": "AIT TV",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -2114,7 +2114,7 @@
     },
     {
       "lcn": 1192,
-      "name": "MAX TV",
+      "name": "KIDS ARENA",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -2123,7 +2123,7 @@
     },
     {
       "lcn": 1193,
-      "name": "AOM TV",
+      "name": "ABS",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -2132,7 +2132,7 @@
     },
     {
       "lcn": 1194,
-      "name": "Al-Umma",
+      "name": "ITAGE TELIFISAN",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -2141,7 +2141,7 @@
     },
     {
       "lcn": 1195,
-      "name": "DIVINE HAND",
+      "name": "BRTV",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -2150,7 +2150,7 @@
     },
     {
       "lcn": 1196,
-      "name": "SEBIOBA",
+      "name": "EZIOKWU TV",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -2159,7 +2159,7 @@
     },
     {
       "lcn": 1197,
-      "name": "EZIOKWU TV",
+      "name": "AOM TV",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -2168,7 +2168,7 @@
     },
     {
       "lcn": 1198,
-      "name": "BRTV",
+      "name": "UTV",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -2177,7 +2177,7 @@
     },
     {
       "lcn": 1199,
-      "name": "ABS",
+      "name": "Al-Umma",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -2186,7 +2186,7 @@
     },
     {
       "lcn": 1200,
-      "name": "UTV",
+      "name": "SEBIOBA",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -2195,7 +2195,7 @@
     },
     {
       "lcn": 1201,
-      "name": "ITAGE TELIFISAN",
+      "name": "PRAISE TV",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -2204,7 +2204,7 @@
     },
     {
       "lcn": 1202,
-      "name": "PRAISE TV",
+      "name": "DIVINE HAND",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -2213,186 +2213,6 @@
     },
     {
       "lcn": 1203,
-      "name": "AL JAZEERA",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 18634,
-      "pol": ""
-    },
-    {
-      "lcn": 1204,
-      "name": "PROPERTY TV",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 18634,
-      "pol": ""
-    },
-    {
-      "lcn": 1205,
-      "name": "ABY TV",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 18634,
-      "pol": ""
-    },
-    {
-      "lcn": 1206,
-      "name": "LUMEN CHRİSTİ TV",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 18634,
-      "pol": ""
-    },
-    {
-      "lcn": 1207,
-      "name": "CRYSTAL TV PRIME",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 18634,
-      "pol": ""
-    },
-    {
-      "lcn": 1208,
-      "name": "MAX TV",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 18634,
-      "pol": ""
-    },
-    {
-      "lcn": 1209,
-      "name": "MX24 TV",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 18634,
-      "pol": ""
-    },
-    {
-      "lcn": 1210,
-      "name": "GHC",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 18634,
-      "pol": ""
-    },
-    {
-      "lcn": 1211,
-      "name": "CRYSTAL MEGA WORLD",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 18634,
-      "pol": ""
-    },
-    {
-      "lcn": 1212,
-      "name": "KPEGAH TV",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 18634,
-      "pol": ""
-    },
-    {
-      "lcn": 1213,
-      "name": "FOOTPRINT TV",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 18634,
-      "pol": ""
-    },
-    {
-      "lcn": 1214,
-      "name": "MBC 2",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 18634,
-      "pol": ""
-    },
-    {
-      "lcn": 1215,
-      "name": "MBC MAX",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 18634,
-      "pol": ""
-    },
-    {
-      "lcn": 1216,
-      "name": "CHARISMA TV",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 18634,
-      "pol": ""
-    },
-    {
-      "lcn": 1217,
-      "name": "AIT TV",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 18634,
-      "pol": ""
-    },
-    {
-      "lcn": 1218,
-      "name": "TODAYS TV",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 18634,
-      "pol": ""
-    },
-    {
-      "lcn": 1219,
-      "name": "TRT WORLD",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 18634,
-      "pol": ""
-    },
-    {
-      "lcn": 1220,
-      "name": "CRYSTAL TV XTRA",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 18634,
-      "pol": ""
-    },
-    {
-      "lcn": 1221,
-      "name": "DW TV",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 18634,
-      "pol": ""
-    },
-    {
-      "lcn": 1222,
-      "name": "CRYSTAL TV PLUS",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 18634,
-      "pol": ""
-    },
-    {
-      "lcn": 1223,
       "name": "SIRIUS TV",
       "sid": 0,
       "tsid": 0,
@@ -2401,7 +2221,34 @@
       "pol": ""
     },
     {
-      "lcn": 1224,
+      "lcn": 1204,
+      "name": "TRT WORLD",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 18634,
+      "pol": ""
+    },
+    {
+      "lcn": 1205,
+      "name": "DW TV",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 18634,
+      "pol": ""
+    },
+    {
+      "lcn": 1206,
+      "name": "MAX TV",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 18634,
+      "pol": ""
+    },
+    {
+      "lcn": 1207,
       "name": "KIDS ARENA",
       "sid": 0,
       "tsid": 0,
@@ -2410,7 +2257,124 @@
       "pol": ""
     },
     {
-      "lcn": 1225,
+      "lcn": 1208,
+      "name": "CRYSTAL TV PLUS",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 18634,
+      "pol": ""
+    },
+    {
+      "lcn": 1209,
+      "name": "AIT TV",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 18634,
+      "pol": ""
+    },
+    {
+      "lcn": 1210,
+      "name": "TODAYS TV",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 18634,
+      "pol": ""
+    },
+    {
+      "lcn": 1211,
+      "name": "MBC MAX",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 18634,
+      "pol": ""
+    },
+    {
+      "lcn": 1212,
+      "name": "LUMEN CHRİSTİ TV",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 18634,
+      "pol": ""
+    },
+    {
+      "lcn": 1213,
+      "name": "CHARISMA TV",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 18634,
+      "pol": ""
+    },
+    {
+      "lcn": 1214,
+      "name": "MX24 TV",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 18634,
+      "pol": ""
+    },
+    {
+      "lcn": 1215,
+      "name": "AL JAZEERA",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 18634,
+      "pol": ""
+    },
+    {
+      "lcn": 1216,
+      "name": "CRYSTAL MEGA WORLD",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 18634,
+      "pol": ""
+    },
+    {
+      "lcn": 1217,
+      "name": "CRYSTAL TV XTRA",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 18634,
+      "pol": ""
+    },
+    {
+      "lcn": 1218,
+      "name": "PROPERTY TV",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 18634,
+      "pol": ""
+    },
+    {
+      "lcn": 1219,
+      "name": "GHC",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 18634,
+      "pol": ""
+    },
+    {
+      "lcn": 1220,
+      "name": "MBC 2",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 18634,
+      "pol": ""
+    },
+    {
+      "lcn": 1221,
       "name": "CASH TV",
       "sid": 0,
       "tsid": 0,
@@ -2419,7 +2383,34 @@
       "pol": ""
     },
     {
-      "lcn": 1226,
+      "lcn": 1222,
+      "name": "KPEGAH TV",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 18634,
+      "pol": ""
+    },
+    {
+      "lcn": 1223,
+      "name": "FOOTPRINT TV",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 18634,
+      "pol": ""
+    },
+    {
+      "lcn": 1224,
+      "name": "CRYSTAL TV PRIME",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 18634,
+      "pol": ""
+    },
+    {
+      "lcn": 1225,
       "name": "RHEMA TV",
       "sid": 0,
       "tsid": 0,
@@ -2428,52 +2419,16 @@
       "pol": ""
     },
     {
+      "lcn": 1226,
+      "name": "ABY TV",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 18634,
+      "pol": ""
+    },
+    {
       "lcn": 1227,
-      "name": "UTV",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 18658,
-      "pol": ""
-    },
-    {
-      "lcn": 1228,
-      "name": "Al-Umma",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 18658,
-      "pol": ""
-    },
-    {
-      "lcn": 1229,
-      "name": "SEBIOBA",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 18658,
-      "pol": ""
-    },
-    {
-      "lcn": 1230,
-      "name": "DIVINE HAND",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 18658,
-      "pol": ""
-    },
-    {
-      "lcn": 1231,
-      "name": "ITAGE TELIFISAN",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 18658,
-      "pol": ""
-    },
-    {
-      "lcn": 1232,
       "name": "ABS",
       "sid": 0,
       "tsid": 0,
@@ -2482,16 +2437,7 @@
       "pol": ""
     },
     {
-      "lcn": 1233,
-      "name": "BRTV",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 18658,
-      "pol": ""
-    },
-    {
-      "lcn": 1234,
+      "lcn": 1228,
       "name": "EZIOKWU TV",
       "sid": 0,
       "tsid": 0,
@@ -2500,7 +2446,7 @@
       "pol": ""
     },
     {
-      "lcn": 1235,
+      "lcn": 1229,
       "name": "PRAISE TV",
       "sid": 0,
       "tsid": 0,
@@ -2509,7 +2455,16 @@
       "pol": ""
     },
     {
-      "lcn": 1236,
+      "lcn": 1230,
+      "name": "BRTV",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 18658,
+      "pol": ""
+    },
+    {
+      "lcn": 1231,
       "name": "AOM TV",
       "sid": 0,
       "tsid": 0,
@@ -2518,25 +2473,52 @@
       "pol": ""
     },
     {
+      "lcn": 1232,
+      "name": "DIVINE HAND",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 18658,
+      "pol": ""
+    },
+    {
+      "lcn": 1233,
+      "name": "UTV",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 18658,
+      "pol": ""
+    },
+    {
+      "lcn": 1234,
+      "name": "ITAGE TELIFISAN",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 18658,
+      "pol": ""
+    },
+    {
+      "lcn": 1235,
+      "name": "Al-Umma",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 18658,
+      "pol": ""
+    },
+    {
+      "lcn": 1236,
+      "name": "SEBIOBA",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 18658,
+      "pol": ""
+    },
+    {
       "lcn": 1237,
-      "name": "HALK TV HD",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 11225,
-      "pol": "V"
-    },
-    {
-      "lcn": 1238,
-      "name": "MELTEM TV",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 11225,
-      "pol": "V"
-    },
-    {
-      "lcn": 1239,
       "name": "TV 5",
       "sid": 0,
       "tsid": 0,
@@ -2545,8 +2527,26 @@
       "pol": "V"
     },
     {
-      "lcn": 1240,
+      "lcn": 1238,
+      "name": "HALK TV HD",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 11225,
+      "pol": "V"
+    },
+    {
+      "lcn": 1239,
       "name": "GZT",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 11225,
+      "pol": "V"
+    },
+    {
+      "lcn": 1240,
+      "name": "MELTEM TV",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -2591,7 +2591,7 @@
     },
     {
       "lcn": 1245,
-      "name": "AL SUNNAH AL NABAWIYAH TV.",
+      "name": "TYT TÜRK",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -2600,7 +2600,7 @@
     },
     {
       "lcn": 1246,
-      "name": "TELENEWS",
+      "name": "AL QURAN AL KAREEM TV.",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -2609,7 +2609,7 @@
     },
     {
       "lcn": 1247,
-      "name": "ÇAY TV",
+      "name": "Bİ KANAL",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -2627,24 +2627,6 @@
     },
     {
       "lcn": 1249,
-      "name": "CEM TV.",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 11425,
-      "pol": "V"
-    },
-    {
-      "lcn": 1250,
-      "name": "TARIM ORMAN EKRANI HD",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 11425,
-      "pol": "V"
-    },
-    {
-      "lcn": 1251,
       "name": "24KZ TV",
       "sid": 0,
       "tsid": 0,
@@ -2653,8 +2635,8 @@
       "pol": "V"
     },
     {
-      "lcn": 1252,
-      "name": "AL QURAN AL KAREEM TV.",
+      "lcn": 1250,
+      "name": "REHBER TV HD",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -2662,7 +2644,16 @@
       "pol": "V"
     },
     {
-      "lcn": 1253,
+      "lcn": 1251,
+      "name": "WITNESS EYE",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 11425,
+      "pol": "V"
+    },
+    {
+      "lcn": 1252,
       "name": "SEMERKAND WAY",
       "sid": 0,
       "tsid": 0,
@@ -2671,8 +2662,17 @@
       "pol": "V"
     },
     {
+      "lcn": 1253,
+      "name": "CEM TV.",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 11425,
+      "pol": "V"
+    },
+    {
       "lcn": 1254,
-      "name": "Bİ KANAL",
+      "name": "FB TV",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -2681,7 +2681,7 @@
     },
     {
       "lcn": 1255,
-      "name": "WITNESS EYE",
+      "name": "KABLO INFO HD",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -2699,7 +2699,7 @@
     },
     {
       "lcn": 1257,
-      "name": "KABLO INFO HD",
+      "name": "ÇAY TV",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -2708,7 +2708,7 @@
     },
     {
       "lcn": 1258,
-      "name": "REHBER TV HD",
+      "name": "TARIM ORMAN EKRANI HD",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -2717,7 +2717,7 @@
     },
     {
       "lcn": 1259,
-      "name": "TYT TÜRK",
+      "name": "TELENEWS",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -2726,7 +2726,7 @@
     },
     {
       "lcn": 1260,
-      "name": "FB TV",
+      "name": "AL SUNNAH AL NABAWIYAH TV.",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -2744,7 +2744,7 @@
     },
     {
       "lcn": 1262,
-      "name": "NTV STYLE",
+      "name": "REN INTERNATIONAL",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -2762,7 +2762,7 @@
     },
     {
       "lcn": 1264,
-      "name": "STS INTERNATIONAL",
+      "name": "RUSSIA 24",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -2771,7 +2771,7 @@
     },
     {
       "lcn": 1265,
-      "name": "START EPIC",
+      "name": "NTV MIR",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -2789,24 +2789,6 @@
     },
     {
       "lcn": 1267,
-      "name": "NTV PRAVO",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 11727,
-      "pol": "V"
-    },
-    {
-      "lcn": 1268,
-      "name": "UMKA",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 11727,
-      "pol": "V"
-    },
-    {
-      "lcn": 1269,
       "name": "TNT MUSIC",
       "sid": 0,
       "tsid": 0,
@@ -2815,34 +2797,7 @@
       "pol": "V"
     },
     {
-      "lcn": 1270,
-      "name": "5 INTERNATIONAL",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 11727,
-      "pol": "V"
-    },
-    {
-      "lcn": 1271,
-      "name": "REN INTERNATIONAL",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 11727,
-      "pol": "V"
-    },
-    {
-      "lcn": 1272,
-      "name": "TNT INT",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 11727,
-      "pol": "V"
-    },
-    {
-      "lcn": 1273,
+      "lcn": 1268,
       "name": "DOMASHNIY INTERNATIONAL",
       "sid": 0,
       "tsid": 0,
@@ -2851,61 +2806,7 @@
       "pol": "V"
     },
     {
-      "lcn": 1274,
-      "name": "NTV SERIAL",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 11727,
-      "pol": "V"
-    },
-    {
-      "lcn": 1275,
-      "name": "NTV MIR",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 11727,
-      "pol": "V"
-    },
-    {
-      "lcn": 1276,
-      "name": "MOSCOW 24",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 11727,
-      "pol": "V"
-    },
-    {
-      "lcn": 1277,
-      "name": "RUSSIA 24",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 11727,
-      "pol": "V"
-    },
-    {
-      "lcn": 1278,
-      "name": "PERETS INTERNATIONAL",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 11727,
-      "pol": "V"
-    },
-    {
-      "lcn": 1279,
-      "name": "IZVESTIYA",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 11727,
-      "pol": "V"
-    },
-    {
-      "lcn": 1280,
+      "lcn": 1269,
       "name": "START WORLD",
       "sid": 0,
       "tsid": 0,
@@ -2914,8 +2815,107 @@
       "pol": "V"
     },
     {
+      "lcn": 1270,
+      "name": "TNT INT",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 11727,
+      "pol": "V"
+    },
+    {
+      "lcn": 1271,
+      "name": "NTV STYLE",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 11727,
+      "pol": "V"
+    },
+    {
+      "lcn": 1272,
+      "name": "PERETS INTERNATIONAL",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 11727,
+      "pol": "V"
+    },
+    {
+      "lcn": 1273,
+      "name": "STS INTERNATIONAL",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 11727,
+      "pol": "V"
+    },
+    {
+      "lcn": 1274,
+      "name": "5 INTERNATIONAL",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 11727,
+      "pol": "V"
+    },
+    {
+      "lcn": 1275,
+      "name": "MOSCOW 24",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 11727,
+      "pol": "V"
+    },
+    {
+      "lcn": 1276,
+      "name": "IZVESTIYA",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 11727,
+      "pol": "V"
+    },
+    {
+      "lcn": 1277,
+      "name": "START EPIC",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 11727,
+      "pol": "V"
+    },
+    {
+      "lcn": 1278,
+      "name": "NTV SERIAL",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 11727,
+      "pol": "V"
+    },
+    {
+      "lcn": 1279,
+      "name": "UMKA",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 11727,
+      "pol": "V"
+    },
+    {
+      "lcn": 1280,
+      "name": "NTV PRAVO",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 11727,
+      "pol": "V"
+    },
+    {
       "lcn": 1281,
-      "name": "EDESSA TV",
+      "name": "SZC",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -2924,7 +2924,7 @@
     },
     {
       "lcn": 1282,
-      "name": "KANAL 7 HD",
+      "name": "KOZA TV HD",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -2942,7 +2942,7 @@
     },
     {
       "lcn": 1284,
-      "name": "ZAROK TV",
+      "name": "SERCEM TV",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -2960,7 +2960,7 @@
     },
     {
       "lcn": 1286,
-      "name": "SERCEM TV",
+      "name": "ZAROK TV",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -2969,15 +2969,6 @@
     },
     {
       "lcn": 1287,
-      "name": "SZC",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12111,
-      "pol": "V"
-    },
-    {
-      "lcn": 1288,
       "name": "EUROSTAR",
       "sid": 0,
       "tsid": 0,
@@ -2986,8 +2977,17 @@
       "pol": "V"
     },
     {
+      "lcn": 1288,
+      "name": "EDESSA TV",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12111,
+      "pol": "V"
+    },
+    {
       "lcn": 1289,
-      "name": "KOZA TV HD",
+      "name": "KANAL 7 HD",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -2996,7 +2996,7 @@
     },
     {
       "lcn": 1290,
-      "name": "AL QURAN AL KAREEM TV",
+      "name": "AL HADATH NEWS CHANNEL",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -3005,7 +3005,7 @@
     },
     {
       "lcn": 1291,
-      "name": "TGRT HABER",
+      "name": "AL SUNNAH AL NABAWIYAH TV",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -3014,7 +3014,7 @@
     },
     {
       "lcn": 1292,
-      "name": "Al Zahra TV",
+      "name": "AL QURAN AL KAREEM TV",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -3032,7 +3032,7 @@
     },
     {
       "lcn": 1294,
-      "name": "TRT EBA",
+      "name": "TGRT HABER",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -3041,7 +3041,7 @@
     },
     {
       "lcn": 1295,
-      "name": "GONCA TV",
+      "name": "Al Zahra TV",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -3050,15 +3050,6 @@
     },
     {
       "lcn": 1296,
-      "name": "AL HADATH NEWS CHANNEL",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 12149,
-      "pol": "V"
-    },
-    {
-      "lcn": 1297,
       "name": "BRT 3",
       "sid": 0,
       "tsid": 0,
@@ -3067,8 +3058,17 @@
       "pol": "V"
     },
     {
+      "lcn": 1297,
+      "name": "TRT EBA",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 12149,
+      "pol": "V"
+    },
+    {
       "lcn": 1298,
-      "name": "KANAL B",
+      "name": "GONCA TV",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -3077,7 +3077,7 @@
     },
     {
       "lcn": 1299,
-      "name": "AL SUNNAH AL NABAWIYAH TV",
+      "name": "KANAL B",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -3086,96 +3086,6 @@
     },
     {
       "lcn": 1300,
-      "name": "NTV MIR",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 11747,
-      "pol": "H"
-    },
-    {
-      "lcn": 1301,
-      "name": "TNT MUSIC",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 11747,
-      "pol": "H"
-    },
-    {
-      "lcn": 1302,
-      "name": "NTV SERIAL",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 11747,
-      "pol": "H"
-    },
-    {
-      "lcn": 1303,
-      "name": "IZVESTIYA",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 11747,
-      "pol": "H"
-    },
-    {
-      "lcn": 1304,
-      "name": "RTVI",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 11747,
-      "pol": "H"
-    },
-    {
-      "lcn": 1305,
-      "name": "RUSSIA 24",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 11747,
-      "pol": "H"
-    },
-    {
-      "lcn": 1306,
-      "name": "MOSCOW 24",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 11747,
-      "pol": "H"
-    },
-    {
-      "lcn": 1307,
-      "name": "START EPIC",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 11747,
-      "pol": "H"
-    },
-    {
-      "lcn": 1308,
-      "name": "START AIR",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 11747,
-      "pol": "H"
-    },
-    {
-      "lcn": 1309,
-      "name": "START WORLD",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 11747,
-      "pol": "H"
-    },
-    {
-      "lcn": 1310,
       "name": "REN INTERNATIONAL",
       "sid": 0,
       "tsid": 0,
@@ -3184,8 +3094,8 @@
       "pol": "H"
     },
     {
-      "lcn": 1311,
-      "name": "5 INTERNATIONAL",
+      "lcn": 1301,
+      "name": "START AIR",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -3193,8 +3103,8 @@
       "pol": "H"
     },
     {
-      "lcn": 1312,
-      "name": "TNT INT",
+      "lcn": 1302,
+      "name": "RUSSIA 24",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -3202,8 +3112,8 @@
       "pol": "H"
     },
     {
-      "lcn": 1313,
-      "name": "DOMASHNIY INTERNATIONAL",
+      "lcn": 1303,
+      "name": "TNT MUSIC",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -3211,16 +3121,7 @@
       "pol": "H"
     },
     {
-      "lcn": 1314,
-      "name": "RTR PLANETA",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 11747,
-      "pol": "H"
-    },
-    {
-      "lcn": 1315,
+      "lcn": 1304,
       "name": "STS INTERNATIONAL",
       "sid": 0,
       "tsid": 0,
@@ -3229,34 +3130,7 @@
       "pol": "H"
     },
     {
-      "lcn": 1316,
-      "name": "NTV PRAVO",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 11747,
-      "pol": "H"
-    },
-    {
-      "lcn": 1317,
-      "name": "UMKA",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 11747,
-      "pol": "H"
-    },
-    {
-      "lcn": 1318,
-      "name": "NTV STYLE",
-      "sid": 0,
-      "tsid": 0,
-      "onid": 1070,
-      "freq": 11747,
-      "pol": "H"
-    },
-    {
-      "lcn": 1319,
+      "lcn": 1305,
       "name": "PERETS INTERNATIONAL",
       "sid": 0,
       "tsid": 0,
@@ -3265,8 +3139,134 @@
       "pol": "H"
     },
     {
+      "lcn": 1306,
+      "name": "NTV PRAVO",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 11747,
+      "pol": "H"
+    },
+    {
+      "lcn": 1307,
+      "name": "START WORLD",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 11747,
+      "pol": "H"
+    },
+    {
+      "lcn": 1308,
+      "name": "DOMASHNIY INTERNATIONAL",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 11747,
+      "pol": "H"
+    },
+    {
+      "lcn": 1309,
+      "name": "TNT INT",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 11747,
+      "pol": "H"
+    },
+    {
+      "lcn": 1310,
+      "name": "NTV STYLE",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 11747,
+      "pol": "H"
+    },
+    {
+      "lcn": 1311,
+      "name": "NTV MIR",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 11747,
+      "pol": "H"
+    },
+    {
+      "lcn": 1312,
+      "name": "RTR PLANETA",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 11747,
+      "pol": "H"
+    },
+    {
+      "lcn": 1313,
+      "name": "NTV SERIAL",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 11747,
+      "pol": "H"
+    },
+    {
+      "lcn": 1314,
+      "name": "START EPIC",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 11747,
+      "pol": "H"
+    },
+    {
+      "lcn": 1315,
+      "name": "UMKA",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 11747,
+      "pol": "H"
+    },
+    {
+      "lcn": 1316,
+      "name": "IZVESTIYA",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 11747,
+      "pol": "H"
+    },
+    {
+      "lcn": 1317,
+      "name": "MOSCOW 24",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 11747,
+      "pol": "H"
+    },
+    {
+      "lcn": 1318,
+      "name": "5 INTERNATIONAL",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 11747,
+      "pol": "H"
+    },
+    {
+      "lcn": 1319,
+      "name": "RTVI",
+      "sid": 0,
+      "tsid": 0,
+      "onid": 1070,
+      "freq": 11747,
+      "pol": "H"
+    },
+    {
       "lcn": 1320,
-      "name": "SRI DALDA MALIGAWA",
+      "name": "FREESAT 49",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -3275,7 +3275,7 @@
     },
     {
       "lcn": 1321,
-      "name": "ATHAVAN",
+      "name": "SRI DALDA MALIGAWA",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -3284,7 +3284,7 @@
     },
     {
       "lcn": 1322,
-      "name": "FREESAT 24",
+      "name": "ATHAVAN",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
@@ -3302,7 +3302,7 @@
     },
     {
       "lcn": 1324,
-      "name": "FREESAT 49",
+      "name": "FREESAT 24",
       "sid": 0,
       "tsid": 0,
       "onid": 1070,
