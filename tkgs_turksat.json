@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.18",
+  "version": "2026.12.19",
   "satellite": "Turksat 42.0E",
   "description": "TKGS Türksat LCN Sıralama Şablonu – Türksat resmi verisi",
-  "updated_at": "2026-12-18T09:10:14.247214+00:00",
+  "updated_at": "2026-12-19T08:54:25.456400+00:00",
   "source": "turksat.com.tr",
   "channel_count": 368,
   "channels": [
